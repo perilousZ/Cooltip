@@ -1,0 +1,25 @@
+## Interface: 11507
+## Title: Cooltip
+## Notes: Customization options for your tooltip
+## Author: Tenakka
+## Version: 1.0.0
+## OptionalDeps: SharedMedia
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables: CooltipDB
+## SavedVariablesPerCharacter: 
+
+# Libraries
+Libs/Ace3/AceAddon-3.0/AceAddon-3.0.xml
+Libs/Ace3/AceDB-3.0/AceDB-3.0.xml
+Libs/Ace3/AceGUI-3.0/AceGUI-3.0.xml
+Libs/Ace3/AceConfig-3.0/AceConfig-3.0.xml
+Libs/LibDBIcon-1.0/embeds.xml
+Libs/LibSharedMedia-3.0/lib.xml
+Libs/AceGUI-3.0-SharedMediaWidgets/widget.xml
+
+Init.lua
+Const.lua
+Core.lua
+Config.lua
+Frames.lua
